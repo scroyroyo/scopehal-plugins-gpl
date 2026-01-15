@@ -161,4 +161,14 @@ bool SCPILinuxGPIBTransport::IsCommandBatchingSupported()
 	return false;
 }
 
+void SCPILinuxGPIBTransport::EnableLocalMode()
+{
+	if (!IsConnected())
+		return;
+
+	//Send GPIB "Go To Local" to re-enable front panel
+	ibloc(m_handle);
+	LogDebug("GPIB: Enabled local mode (front panel unlocked)\n");
+}
+
 #endif

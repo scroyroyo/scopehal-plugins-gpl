@@ -62,6 +62,9 @@ public:
 	bool IsCommandBatchingSupported() override;
 	bool IsConnected() override;
 
+	//Enable local mode (re-enable front panel controls)
+	void EnableLocalMode();
+
 	TRANSPORT_INITPROC(SCPILinuxGPIBTransport)
 
 protected:
