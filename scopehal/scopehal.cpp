@@ -49,6 +49,7 @@
 #include "KeysightDCA.h"
 #include "LeCroyOscilloscope.h"
 #include "LeCroyFWPOscilloscope.h"
+#include "LeCroyLT264Oscilloscope.h"
 #include "MagnovaOscilloscope.h"
 #include "PicoOscilloscope.h"
 #include "RigolOscilloscope.h"
@@ -250,6 +251,7 @@ void DriverStaticInit()
 	AddDriverClass(RSRTO6Oscilloscope);
 	AddDriverClass(LeCroyOscilloscope);
 	AddDriverClass(LeCroyFWPOscilloscope);
+	AddDriverClass(LeCroyLT264Oscilloscope);
 	AddDriverClass(MagnovaOscilloscope);
 	AddDriverClass(SiglentSCPIOscilloscope);
 	AddDriverClass(TektronixOscilloscope);

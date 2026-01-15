@@ -171,6 +171,7 @@ set(SCOPEHAL_SOURCES
 	KeysightDCA.cpp
 	LeCroyOscilloscope.cpp
 	LeCroyFWPOscilloscope.cpp
+	LeCroyLT264Oscilloscope.cpp
 	MagnovaOscilloscope.cpp
 	MockOscilloscope.cpp
 	MultiLaneBERT.cpp
